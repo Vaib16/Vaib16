@@ -23,4 +23,4 @@
 `Power BI` `DAX` `Power Query` `SQL` `Python` `pandas` `statsmodels` `scikit-learn` `Excel` `Jupyter`
 
 #### Connect
-[LinkedIn](https://www.linkedin.com/in/vaibhav-sonia-473065199/) · [Portfolio](https://app.notion.com/p/Hey-there-I-m-Vaibhav-Sonia-263257e7c56b80288f1cef72a89d8739) · contactvaibhavsonia@gmail.com
+[LinkedIn](https://www.linkedin.com/in/vaibhav-sonia-473065199/) · [Portfolio](https://vaibhav-sonia.super.site/) · contactvaibhavsonia@gmail.com
